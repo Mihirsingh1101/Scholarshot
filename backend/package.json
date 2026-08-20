@@ -1,0 +1,15 @@
+{
+  "name": "scholarshot-backend-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed:openalex": "node scripts/seed-openalex.mjs",
+    "test:live-enrich": "node scripts/test-live-enrich.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.106.2",
+    "dotenv": "^16.6.1",
+    "react-native-url-polyfill": "^3.0.0"
+  }
+}

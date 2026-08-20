@@ -1,0 +1,5 @@
+admin/
+backend/
+supabase/
+.env*
+home_screen.html
